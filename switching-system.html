@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switching System - MADE: NETWORK</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="site-title"><i class="fa-solid fa-globe"></i> MADE: NETWORK</h1>
+            <p class="subtitle">Simulate the concept of connecting families to a wider world through the existing telephone network, transcending the limitations of sending floppy disks via email</p>
+        </header>
+        
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="homepage.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="threshold.html" class="nav-link">Threshold problem</a></li>
+                <li class="nav-item"><a href="analog-control.html" class="nav-link">Analog control</a></li>
+                <li class="nav-item"><a href="desktop-system.html" class="nav-link">Desktop System</a></li>
+                <li class="nav-item"><a href="switching-system.html" class="nav-link active">Switching System</a></li>
+                <li class="nav-item"><a href="simulation-description.html" class="nav-link">Simulation description</a></li>
+            </ul>
+        </nav>
+        
+        <div class="card">
+            <h2 class="card-title"><i class="fa-solid fa-arrows-left-right"></i> Switching System</h2>
+            
+            <div class="question-box">
+                <p class="question">If we want people to be able to use information technology at home and connect to a wider world in ways that go beyond sending floppy disks through the mail, how can we connect homes to the broader world?</p>
+                <p class="answer">A natural answer is to use the telephone network, which is already in place to transmit people's voices from one house to another, or between houses and institutions.</p>
+            </div>
+            
+            <div class="diagram-container">
+                <h3 class="card-title"><i class="fa-solid fa-network-wired"></i> Network Path</h3>
+                
+                <div class="diagram-row">
+                    <div class="diagram-node">
+                        <h4><i class="fa-solid fa-house"></i> Home</h4>
+                        <p>Origin</p>
+                    </div>
+                    
+                    <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    
+                    <div class="diagram-node">
+                        <h4><i class="fa-solid fa-share"></i> Switch</h4>
+                        <p>Local</p>
+                    </div>
+                    
+                    <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                    
+                    <div class="diagram-node">
+                        <h4><i class="fa-solid fa-database"></i> Server</h4>
+                        <p>Destination</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="diagram-container">
+                <h3 class="card-title"><i class="fa-solid fa-arrows-left-right"></i> Data Flow</h3>
+                
+                <div class="flow-container">
+                    <div class="flow-item">
+                        <div class="flow-number">1</div>
+                        <div class="flow-info">
+                            <h4>Connection Request</h4>
+                            <p>Home initiates connection through modem</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-item">
+                        <div class="flow-number">2</div>
+                        <div class="flow-info">
+                            <h4>Switching</h4>
+                            <p>Telephone exchange routes the call</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-item">
+                        <div class="flow-number">3</div>
+                        <div class="flow-info">
+                            <h4>Data Transfer</h4>
+                            <p>Information flows between endpoints</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

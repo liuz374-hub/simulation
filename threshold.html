@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Threshold problem - MADE: NETWORK</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="site-title"><i class="fa-solid fa-globe"></i> MADE: NETWORK</h1>
+            <p class="subtitle">Simulate the concept of connecting families to a wider world through the existing telephone network, transcending the limitations of sending floppy disks via email</p>
+        </header>
+        
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="homepage.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="threshold.html" class="nav-link active">Threshold problem</a></li>
+                <li class="nav-item"><a href="analog-control.html" class="nav-link">Analog control</a></li>
+                <li class="nav-item"><a href="desktop-system.html" class="nav-link">Desktop System</a></li>
+                <li class="nav-item"><a href="switching-system.html" class="nav-link">Switching System</a></li>
+                <li class="nav-item"><a href="simulation-description.html" class="nav-link">Simulation description</a></li>
+            </ul>
+        </nav>
+        
+        <div class="card">
+            <h2 class="card-title"><i class="fa-solid fa-circle-question"></i> Threshold problem</h2>
+            
+            <div class="question-box">
+                <p class="question">If we want people to be able to use information technology at home and connect to the Internet in a way that goes beyond sending floppy disks via email, how can we link our homes to a wider world?</p>
+                <p class="answer">A natural answer is to leverage the telephone network, which is already in place to transmit people's voices from one house to another, or between homes and institutions.</p>
+            </div>
+            
+            <div class="diagram-container">
+                <h3 class="card-title"><i class="fa-solid fa-network-wired"></i> Telephone Line Connection</h3>
+                
+                <div class="network-diagram" style="flex-wrap: wrap; gap: 30px;">
+                    <div class="network-node">
+                        <div class="node-icon home"><i class="fa-solid fa-house"></i></div>
+                        <span class="node-label">Home 1</span>
+                    </div>
+                    <div class="network-line" style="width: 60px;"></div>
+                    <div class="network-node">
+                        <div class="node-icon home"><i class="fa-solid fa-house"></i></div>
+                        <span class="node-label">Home 2</span>
+                    </div>
+                    <div class="network-line" style="width: 60px;"></div>
+                    <div class="network-node">
+                        <div class="node-icon server"><i class="fa-solid fa-building"></i></div>
+                        <span class="node-label">Institution</span>
+                    </div>
+                </div>
+                
+                <div style="display: flex; justify-content: space-around; margin-top: 30px; flex-wrap: wrap; gap: 20px;">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 40px; height: 2px; background: rgba(119, 141, 169, 0.5);"></div>
+                        <span style="color: #778da9; font-size: 0.9rem;">Active Connection</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 40px; height: 2px; background: rgba(119, 141, 169, 0.2);"></div>
+                        <span style="color: #778da9; font-size: 0.9rem;">Pending</span>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="info-note">This visualization demonstrates how telephone lines can connect homes to institutions.</p>
+        </div>
+        
+    </div>
+</body>
+</html>

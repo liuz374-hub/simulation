@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analog control - MADE: NETWORK</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="site-title"><i class="fa-solid fa-globe"></i> MADE: NETWORK</h1>
+            <p class="subtitle">Simulate the concept of connecting families to a wider world through the existing telephone network, transcending the limitations of sending floppy disks via email</p>
+        </header>
+        
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="homepage.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="threshold.html" class="nav-link">Threshold problem</a></li>
+                <li class="nav-item"><a href="analog-control.html" class="nav-link active">Analog control</a></li>
+                <li class="nav-item"><a href="desktop-system.html" class="nav-link">Desktop System</a></li>
+                <li class="nav-item"><a href="switching-system.html" class="nav-link">Switching System</a></li>
+                <li class="nav-item"><a href="simulation-description.html" class="nav-link">Simulation description</a></li>
+            </ul>
+        </nav>
+        
+        <div class="card">
+            <h2 class="card-title"><i class="fa-solid fa-sliders"></i> Analog control</h2>
+            
+            <div class="controls">
+                <div class="control-item">
+                    <div class="control-label">
+                        <i class="fa-solid fa-volume-high"></i>
+                        <span>Increase Noise</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="noise-toggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                
+                <div class="control-item">
+                    <div class="control-label">
+                        <i class="fa-solid fa-compress"></i>
+                        <span>Compress Text</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="compress-toggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                
+                <div class="control-item">
+                    <div class="control-label">
+                        <i class="fa-solid fa-database"></i>
+                        <span>Show Infrastructure</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="infrastructure-toggle" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+            
+            <p class="info-note">These changes will affect the way information is displayed, not the information itself.</p>
+            
+            <div class="question-box" style="margin-top: 25px;">
+                <p class="question">How can we simulate the challenges of analog telephone lines when transmitting digital data?</p>
+                <p class="answer">Modems convert digital signals from computers into analog signals that can travel over telephone lines, dealing with noise and signal degradation along the way.</p>
+            </div>
+        </div>
+       
+    </div>
+</body>
+</html>
